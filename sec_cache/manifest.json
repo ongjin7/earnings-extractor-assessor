@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T09:59:23+08:00",
+  "fetched_at": "2026-11-29T10:35:25+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,129 +16,129 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 122 ms"
+      "detail": "HTTP 200, 60 KB in 75 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 75 ms"
+      "detail": "HTTP 200, 60 KB in 30 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 61 ms"
+      "detail": "HTTP 200, 60 KB in 16 ms"
     },
     {
       "name": "Earnings radar, page 4",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=300",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 47 ms"
+      "detail": "HTTP 200, 17 KB in 33 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 88 ms"
+      "detail": "HTTP 200, 148 KB in 55 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 49 ms"
+      "detail": "HTTP 200, 1 KB in 128 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 92 ms"
+      "detail": "HTTP 200, 361 KB in 65 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 59 ms"
+      "detail": "HTTP 200, 156 KB in 15 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 31 ms"
+      "detail": "HTTP 200, 1 KB in 68 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 131 ms"
+      "detail": "HTTP 200, 657 KB in 77 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 46 ms"
+      "detail": "HTTP 200, 153 KB in 25 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1645460/000119312526463741/index.json",
+      "name": "BranchOut Food Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226052833/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 40 ms"
+      "detail": "HTTP 200, 1 KB in 64 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1645460/000119312526463741/cue-ex99_1.htm",
+      "name": "BranchOut Food Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226052833/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 222 KB in 84 ms"
+      "detail": "HTTP 200, 120 KB in 192 ms"
     },
     {
-      "name": "GLADSTONE CAPITAL CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1143513/000119312526465633/index.json",
+      "name": "MOVADO GROUP INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 52 ms"
+      "detail": "HTTP 200, 1 KB in 54 ms"
     },
     {
-      "name": "GLADSTONE CAPITAL CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1143513/000119312526465633/d175768dex991.htm",
+      "name": "MOVADO GROUP INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/72573/000095014226003145/eh260858771_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 50 KB in 88 ms"
+      "detail": "HTTP 200, 226 KB in 119 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 96 ms"
+      "detail": "HTTP 200, 3,175 KB in 43 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 124 ms"
+      "detail": "HTTP 200, 4,447 KB in 21 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 67 ms"
+      "detail": "HTTP 200, 2,745 KB in 20 ms"
     },
     {
-      "name": "Cue Biopharma, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001645460.json",
+      "name": "BranchOut Food Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001962481.json",
       "ok": true,
-      "detail": "HTTP 200, 1,227 KB in 702 ms"
+      "detail": "HTTP 200, 648 KB in 142 ms"
     },
     {
-      "name": "GLADSTONE CAPITAL CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001143513.json",
+      "name": "MOVADO GROUP INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072573.json",
       "ok": true,
-      "detail": "HTTP 200, 856 KB in 115 ms"
+      "detail": "HTTP 200, 3,622 KB in 254 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000072573.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001143513.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001645460.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001962481.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -148,11 +148,11 @@
     "efts.sec.gov_search-index_from300.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1143513_000119312526465633_d175768dex991.htm",
-    "www.sec.gov_Archives_edgar_data_1143513_000119312526465633_index.json",
-    "www.sec.gov_Archives_edgar_data_1645460_000119312526463741_cue-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1645460_000119312526463741_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_1962481_000149315226052833_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1962481_000149315226052833_index.json",
+    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_eh260858771_ex9901.htm",
+    "www.sec.gov_Archives_edgar_data_72573_000095014226003145_index.json"
   ]
 }
