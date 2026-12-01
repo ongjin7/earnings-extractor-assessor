@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T17:53:52+08:00",
+  "fetched_at": "2026-12-01T18:08:32+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 40 ms"
+      "detail": "HTTP 200, 59 KB in 135 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 19 ms"
+      "detail": "HTTP 200, 60 KB in 90 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 17 ms"
+      "detail": "HTTP 200, 6 KB in 68 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 39 ms"
+      "detail": "HTTP 200, 149 KB in 69 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 204 ms"
+      "detail": "HTTP 200, 1 KB in 73 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 70 ms"
+      "detail": "HTTP 200, 361 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 22 ms"
+      "detail": "HTTP 200, 156 KB in 42 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 53 ms"
+      "detail": "HTTP 200, 1 KB in 36 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 71 ms"
+      "detail": "HTTP 200, 657 KB in 94 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 23 ms"
+      "detail": "HTTP 200, 153 KB in 97 ms"
     },
     {
       "name": "MATTHEWS INTERNATIONAL CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000118/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 38 ms"
+      "detail": "HTTP 200, 3 KB in 88 ms"
     },
     {
       "name": "MATTHEWS INTERNATIONAL CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000118/ex991_4q2026earningspr.htm",
       "ok": true,
-      "detail": "HTTP 200, 348 KB in 72 ms"
+      "detail": "HTTP 200, 348 KB in 121 ms"
     },
     {
       "name": "Expion Energy, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000435/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 33 ms"
+      "detail": "HTTP 200, 1 KB in 95 ms"
     },
     {
       "name": "Expion Energy, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1894954/000190359626000435/ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 105 KB in 117 ms"
+      "detail": "HTTP 200, 105 KB in 46 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 38 ms"
+      "detail": "HTTP 200, 3,175 KB in 56 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 25 ms"
+      "detail": "HTTP 200, 4,447 KB in 49 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 38 ms"
+      "detail": "HTTP 200, 2,745 KB in 50 ms"
     },
     {
       "name": "MATTHEWS INTERNATIONAL CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063296.json",
       "ok": true,
-      "detail": "HTTP 200, 3,593 KB in 443 ms"
+      "detail": "HTTP 200, 3,593 KB in 116 ms"
     },
     {
       "name": "Expion Energy, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001894954.json",
       "ok": true,
-      "detail": "HTTP 200, 737 KB in 237 ms"
+      "detail": "HTTP 200, 737 KB in 262 ms"
     }
   ],
   "files": [
