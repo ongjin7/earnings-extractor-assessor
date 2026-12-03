@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-03T00:59:37+08:00",
+  "fetched_at": "2026-12-04T04:58:27+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-18",
-    "end": "2026-12-02",
+    "start": "2026-11-19",
+    "end": "2026-12-03",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,124 +14,124 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 227 ms"
+      "detail": "HTTP 200, 59 KB in 72 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-19&enddt=2026-12-03&from=100",
       "ok": true,
-      "detail": "HTTP 200, 53 KB in 175 ms"
+      "detail": "HTTP 200, 54 KB in 21 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 223 ms"
+      "detail": "HTTP 200, 148 KB in 91 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 96 ms"
+      "detail": "HTTP 200, 1 KB in 368 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 178 ms"
+      "detail": "HTTP 200, 361 KB in 565 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 156 ms"
+      "detail": "HTTP 200, 156 KB in 23 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 61 ms"
+      "detail": "HTTP 200, 1 KB in 2264 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 69 ms"
+      "detail": "HTTP 200, 657 KB in 1008 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 60 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
-      "name": "AgEagle Aerial Systems Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/index.json",
+      "name": "Workday, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 34 ms"
+      "detail": "HTTP 200, 1 KB in 536 ms"
     },
     {
-      "name": "AgEagle Aerial Systems Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/ex99-1.htm",
+      "name": "Workday, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/0001327811-26-000057-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 34 KB in 62 ms"
+      "detail": "HTTP 200, 9 KB in 217 ms"
     },
     {
-      "name": "INGLES MARKETS INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/index.json",
+      "name": "Workday, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000057/wday-10312026x991.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 62 ms"
+      "detail": "HTTP 200, 324 KB in 209 ms"
     },
     {
-      "name": "INGLES MARKETS INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/0001437749-26-038232-index.htm",
+      "name": "DICK'S SPORTING GOODS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/index.json",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 362 ms"
     },
     {
-      "name": "INGLES MARKETS INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/ex_1050620.htm",
+      "name": "DICK'S SPORTING GOODS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000039/dks-20261031xex991earnings.htm",
       "ok": true,
-      "detail": "HTTP 200, 136 KB in 62 ms"
+      "detail": "HTTP 200, 637 KB in 406 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 231 ms"
+      "detail": "HTTP 200, 3,175 KB in 61 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 76 ms"
+      "detail": "HTTP 200, 4,447 KB in 20 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 72 ms"
+      "detail": "HTTP 200, 2,745 KB in 115 ms"
     },
     {
-      "name": "AgEagle Aerial Systems Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008504.json",
+      "name": "Workday, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001327811.json",
       "ok": true,
-      "detail": "HTTP 200, 2,727 KB in 278 ms"
+      "detail": "HTTP 200, 3,320 KB in 101 ms"
     },
     {
-      "name": "INGLES MARKETS INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050493.json",
+      "name": "DICK'S SPORTING GOODS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001089063.json",
       "ok": true,
-      "detail": "HTTP 200, 1,909 KB in 1102 ms"
+      "detail": "HTTP 200, 2,991 KB in 155 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000008504.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000050493.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001089063.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001327811.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1089063_000108906326000039_dks-20261031xex991earnings.htm",
+    "www.sec.gov_Archives_edgar_data_1089063_000108906326000039_index.json",
+    "www.sec.gov_Archives_edgar_data_1327811_000132781126000057_0001327811-26-000057-index.htm",
+    "www.sec.gov_Archives_edgar_data_1327811_000132781126000057_index.json",
+    "www.sec.gov_Archives_edgar_data_1327811_000132781126000057_wday-10312026x991.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_0001437749-26-038232-index.htm",
-    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_ex_1050620.htm",
-    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_index.json",
-    "www.sec.gov_Archives_edgar_data_8504_000149315226054770_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_8504_000149315226054770_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
   ]
 }
