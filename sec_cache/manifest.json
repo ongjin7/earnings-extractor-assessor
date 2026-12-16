@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:29:10+08:00",
+  "fetched_at": "2026-12-16T17:36:23+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,49 +16,49 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 75 ms"
+      "detail": "HTTP 200, 59 KB in 84 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 60 ms"
+      "detail": "HTTP 200, 49 KB in 40 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 58 ms"
+      "detail": "HTTP 200, 148 KB in 60 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 84 ms"
+      "detail": "HTTP 200, 1 KB in 141 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 69 ms"
+      "detail": "HTTP 200, 361 KB in 42 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 20 ms"
+      "detail": "HTTP 200, 156 KB in 35 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 58 ms"
+      "detail": "HTTP 200, 2 KB in 47 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 78 ms"
+      "detail": "HTTP 200, 657 KB in 52 ms"
     },
     {
       "name": "Meta Platforms filings list",
@@ -70,67 +70,67 @@
       "name": "DONALDSON Co INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 82 ms"
+      "detail": "HTTP 200, 1 KB in 84 ms"
     },
     {
       "name": "DONALDSON Co INC filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 151 ms"
+      "detail": "HTTP 200, 10 KB in 68 ms"
     },
     {
       "name": "DONALDSON Co INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm",
       "ok": true,
-      "detail": "HTTP 200, 374 KB in 175 ms"
+      "detail": "HTTP 200, 374 KB in 105 ms"
     },
     {
       "name": "ARK RESTAURANTS CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 56 ms"
+      "detail": "HTTP 200, 1 KB in 100 ms"
     },
     {
       "name": "ARK RESTAURANTS CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/0000779544-26-000042-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 117 ms"
+      "detail": "HTTP 200, 10 KB in 77 ms"
     },
     {
       "name": "ARK RESTAURANTS CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/779544/000077954426000042/a20268-kearningsreleaseex.htm",
       "ok": true,
-      "detail": "HTTP 200, 130 KB in 75 ms"
+      "detail": "HTTP 200, 130 KB in 66 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 31 ms"
+      "detail": "HTTP 200, 3,175 KB in 63 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 36 ms"
+      "detail": "HTTP 200, 4,447 KB in 69 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 21 ms"
+      "detail": "HTTP 200, 2,745 KB in 95 ms"
     },
     {
       "name": "DONALDSON Co INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029644.json",
       "ok": true,
-      "detail": "HTTP 200, 3,609 KB in 70 ms"
+      "detail": "HTTP 200, 3,609 KB in 317 ms"
     },
     {
       "name": "ARK RESTAURANTS CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000779544.json",
       "ok": true,
-      "detail": "HTTP 200, 2,481 KB in 58 ms"
+      "detail": "HTTP 200, 2,481 KB in 261 ms"
     }
   ],
   "files": [
