@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-18T08:57:34+08:00",
+  "fetched_at": "2026-12-19T08:23:25+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-03",
-    "end": "2026-12-17",
+    "start": "2026-12-04",
+    "end": "2026-12-18",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,125 +14,125 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 380 ms"
+      "detail": "HTTP 200, 59 KB in 82 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-17&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 432 ms"
+      "detail": "HTTP 200, 44 KB in 55 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 95 ms"
+      "detail": "HTTP 200, 148 KB in 71 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 100 ms"
+      "detail": "HTTP 200, 1 KB in 147 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 142 ms"
+      "detail": "HTTP 200, 361 KB in 93 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 64 ms"
+      "detail": "HTTP 200, 156 KB in 14 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 65 ms"
+      "detail": "HTTP 200, 2 KB in 120 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 175 ms"
+      "detail": "HTTP 200, 657 KB in 255 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 49 ms"
+      "detail": "HTTP 200, 153 KB in 15 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/index.json",
+      "name": "NewtekOne, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 173 ms"
+      "detail": "HTTP 200, 2 KB in 65 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/0001171843-26-007985-index.htm",
+      "name": "NewtekOne, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 162 ms"
+      "detail": "HTTP 200, 11 KB in 133 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007985/exh_991.htm",
+      "name": "NewtekOne, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
       "ok": true,
-      "detail": "HTTP 200, 298 KB in 112 ms"
+      "detail": "HTTP 200, 4 KB in 335 ms"
     },
     {
-      "name": "POWERCOMPUTE, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/index.json",
+      "name": "Rafael Holdings, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 96 ms"
+      "detail": "HTTP 200, 1 KB in 219 ms"
     },
     {
-      "name": "POWERCOMPUTE, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/lmfa-ex99_1.htm",
+      "name": "Rafael Holdings, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea031536101ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 84 ms"
+      "detail": "HTTP 200, 52 KB in 185 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 106 ms"
+      "detail": "HTTP 200, 3,175 KB in 84 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 78 ms"
+      "detail": "HTTP 200, 4,447 KB in 89 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 105 ms"
+      "detail": "HTTP 200, 2,745 KB in 75 ms"
     },
     {
-      "name": "HOOKER FURNISHINGS Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001077688.json",
+      "name": "NewtekOne, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 3,227 KB in 506 ms"
+      "detail": "HTTP 200, 1,257 KB in 67 ms"
     },
     {
-      "name": "POWERCOMPUTE, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
+      "name": "Rafael Holdings, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713863.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 218 ms"
+      "detail": "HTTP 200, 1,945 KB in 325 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001077688.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001640384.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001713863.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -140,12 +140,12 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_0001171843-26-007985-index.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_exh_991.htm",
-    "www.sec.gov_Archives_edgar_data_1077688_000117184326007985_index.json",
-    "www.sec.gov_Archives_edgar_data_1640384_000119312526492688_index.json",
-    "www.sec.gov_Archives_edgar_data_1640384_000119312526492688_lmfa-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_1713863_000121390026129319_ea031536101ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1713863_000121390026129319_index.json"
   ]
 }
