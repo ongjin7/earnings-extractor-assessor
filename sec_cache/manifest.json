@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-20T07:58:33+08:00",
+  "fetched_at": "2026-12-21T08:21:47+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-05",
-    "end": "2026-12-19",
+    "start": "2026-12-06",
+    "end": "2026-12-20",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,119 +14,119 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 72 ms"
+      "detail": "HTTP 200, 59 KB in 85 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-19&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-20&from=100",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 34 ms"
+      "detail": "HTTP 200, 42 KB in 46 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 152 ms"
+      "detail": "HTTP 200, 148 KB in 190 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 1 KB in 97 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 172 ms"
+      "detail": "HTTP 200, 361 KB in 74 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 54 ms"
+      "detail": "HTTP 200, 156 KB in 164 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 66 ms"
+      "detail": "HTTP 200, 2 KB in 50 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 74 ms"
+      "detail": "HTTP 200, 657 KB in 168 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 37 ms"
+      "detail": "HTTP 200, 153 KB in 121 ms"
     },
     {
-      "name": "lululemon athletica inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/index.json",
+      "name": "NORDSON CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 76 ms"
     },
     {
-      "name": "lululemon athletica inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+      "name": "NORDSON CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/ndsn-20261213xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 210 KB in 50 ms"
+      "detail": "HTTP 200, 396 KB in 78 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/index.json",
+      "name": "LENNAR CORP /NEW/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 137 ms"
+      "detail": "HTTP 200, 1 KB in 110 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1826470/000119312526491021/woof-ex99_1.htm",
+      "name": "LENNAR CORP /NEW/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
       "ok": true,
-      "detail": "HTTP 200, 744 KB in 146 ms"
+      "detail": "HTTP 200, 378 KB in 319 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 68 ms"
+      "detail": "HTTP 200, 3,175 KB in 191 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 68 ms"
+      "detail": "HTTP 200, 4,447 KB in 224 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 52 ms"
+      "detail": "HTTP 200, 2,745 KB in 196 ms"
     },
     {
-      "name": "lululemon athletica inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397187.json",
+      "name": "NORDSON CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json",
       "ok": true,
-      "detail": "HTTP 200, 2,937 KB in 236 ms"
+      "detail": "HTTP 200, 3,300 KB in 285 ms"
     },
     {
-      "name": "Petco Health & Wellness Company, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001826470.json",
+      "name": "LENNAR CORP /NEW/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920760.json",
       "ok": true,
-      "detail": "HTTP 200, 1,049 KB in 264 ms"
+      "detail": "HTTP 200, 2,853 KB in 198 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000072331.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000920760.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001397187.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001826470.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -134,11 +134,11 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1397187_000139718726000149_index.json",
-    "www.sec.gov_Archives_edgar_data_1397187_000139718726000149_lulu-20261101xex991.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_1826470_000119312526491021_index.json",
-    "www.sec.gov_Archives_edgar_data_1826470_000119312526491021_woof-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_72331_000007233126000085_index.json",
+    "www.sec.gov_Archives_edgar_data_72331_000007233126000085_ndsn-20261213xex991.htm",
+    "www.sec.gov_Archives_edgar_data_920760_000162828026079770_ex991-20261130x8kq4.htm",
+    "www.sec.gov_Archives_edgar_data_920760_000162828026079770_index.json"
   ]
 }
