@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T09:15:26+08:00",
+  "fetched_at": "2026-12-25T09:42:47+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 65 ms"
+      "detail": "HTTP 200, 60 KB in 846 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-10&enddt=2026-12-24&from=100",
       "ok": true,
-      "detail": "HTTP 200, 22 KB in 31 ms"
+      "detail": "HTTP 200, 22 KB in 237 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 64 ms"
+      "detail": "HTTP 200, 148 KB in 196 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 110 ms"
+      "detail": "HTTP 200, 1 KB in 188 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 121 ms"
+      "detail": "HTTP 200, 361 KB in 172 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 37 ms"
+      "detail": "HTTP 200, 156 KB in 83 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 65 ms"
+      "detail": "HTTP 200, 2 KB in 35 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 64 ms"
+      "detail": "HTTP 200, 657 KB in 62 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 45 ms"
+      "detail": "HTTP 200, 153 KB in 73 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 216 ms"
+      "detail": "HTTP 200, 1 KB in 129 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P press release",
       "url": "https://www.sec.gov/Archives/edgar/data/922358/000110465926136383/fgp-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 377 KB in 79 ms"
+      "detail": "HTTP 200, 377 KB in 262 ms"
     },
     {
       "name": "Aspen Neuroscience, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 59 ms"
+      "detail": "HTTP 200, 3 KB in 87 ms"
     },
     {
       "name": "Aspen Neuroscience, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 128 KB in 250 ms"
+      "detail": "HTTP 200, 128 KB in 145 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 76 ms"
+      "detail": "HTTP 200, 3,175 KB in 274 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 73 ms"
+      "detail": "HTTP 200, 4,447 KB in 196 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 51 ms"
+      "detail": "HTTP 200, 2,745 KB in 190 ms"
     },
     {
       "name": "FERRELLGAS PARTNERS L P company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922358.json",
       "ok": true,
-      "detail": "HTTP 200, 3,298 KB in 825 ms"
+      "detail": "HTTP 200, 3,298 KB in 368 ms"
     },
     {
       "name": "Aspen Neuroscience, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002124080.json",
       "ok": true,
-      "detail": "HTTP 200, 83 KB in 154 ms"
+      "detail": "HTTP 200, 83 KB in 138 ms"
     }
   ],
   "files": [
