@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-27T09:00:00+08:00",
+  "fetched_at": "2026-12-28T08:58:03+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-12",
-    "end": "2026-12-26",
+    "start": "2026-12-13",
+    "end": "2026-12-27",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,123 +14,123 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 100 ms"
+      "detail": "HTTP 200, 61 KB in 190 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27&from=100",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 52 ms"
+      "detail": "HTTP 200, 5 KB in 107 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 50 ms"
+      "detail": "HTTP 200, 148 KB in 69 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 134 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 62 ms"
+      "detail": "HTTP 200, 361 KB in 70 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 59 ms"
+      "detail": "HTTP 200, 156 KB in 56 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 27 ms"
+      "detail": "HTTP 200, 2 KB in 53 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 129 ms"
+      "detail": "HTTP 200, 657 KB in 79 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 54 ms"
+      "detail": "HTTP 200, 153 KB in 51 ms"
     },
     {
-      "name": "CARMAX INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/index.json",
+      "name": "DARDEN RESTAURANTS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 31 ms"
+      "detail": "HTTP 200, 1 KB in 133 ms"
     },
     {
-      "name": "CARMAX INC filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/0001170010-26-000114-index.htm",
+      "name": "DARDEN RESTAURANTS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 139 ms"
+      "detail": "HTTP 200, 240 KB in 116 ms"
     },
     {
-      "name": "CARMAX INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000114/q3fy27earningsrelease.htm",
+      "name": "FACTSET RESEARCH SYSTEMS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/index.json",
       "ok": true,
-      "detail": "HTTP 200, 489 KB in 72 ms"
+      "detail": "HTTP 200, 2 KB in 61 ms"
     },
     {
-      "name": "BLACKBERRY Ltd filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/index.json",
+      "name": "FACTSET RESEARCH SYSTEMS INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 42 ms"
+      "detail": "HTTP 200, 10 KB in 140 ms"
     },
     {
-      "name": "BLACKBERRY Ltd press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
+      "name": "FACTSET RESEARCH SYSTEMS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fdsq12027earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 649 KB in 79 ms"
+      "detail": "HTTP 200, 523 KB in 75 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 82 ms"
+      "detail": "HTTP 200, 3,175 KB in 192 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 81 ms"
+      "detail": "HTTP 200, 4,447 KB in 100 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 65 ms"
+      "detail": "HTTP 200, 2,745 KB in 82 ms"
     },
     {
-      "name": "CARMAX INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001170010.json",
+      "name": "DARDEN RESTAURANTS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000940944.json",
       "ok": true,
-      "detail": "HTTP 200, 4,153 KB in 88 ms"
+      "detail": "HTTP 200, 4,111 KB in 1416 ms"
     },
     {
-      "name": "BLACKBERRY Ltd company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070235.json",
+      "name": "FACTSET RESEARCH SYSTEMS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013237.json",
       "ok": true,
-      "detail": "HTTP 200, 2,331 KB in 124 ms"
+      "detail": "HTTP 200, 3,840 KB in 687 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000940944.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001013237.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001070235.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001170010.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
@@ -138,14 +138,14 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
+    "www.sec.gov_Archives_edgar_data_1013237_000162828026079909_0001628280-26-079909-index.htm",
+    "www.sec.gov_Archives_edgar_data_1013237_000162828026079909_fdsq12027earningsrelease.htm",
+    "www.sec.gov_Archives_edgar_data_1013237_000162828026079909_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_index.json",
-    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_q3fy27ex-991.htm",
-    "www.sec.gov_Archives_edgar_data_1170010_000117001026000114_0001170010-26-000114-index.htm",
-    "www.sec.gov_Archives_edgar_data_1170010_000117001026000114_index.json",
-    "www.sec.gov_Archives_edgar_data_1170010_000117001026000114_q3fy27earningsrelease.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_940944_000094094426000079_exhibit991-q2fy27.htm",
+    "www.sec.gov_Archives_edgar_data_940944_000094094426000079_index.json"
   ]
 }
